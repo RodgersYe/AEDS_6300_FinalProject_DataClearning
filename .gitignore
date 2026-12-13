@@ -1,0 +1,23 @@
+# Large raw and processed datasets
+/data_raw/*
+!/data_raw/taxi_zone_lookup.csv
+!/data_raw/.gitkeep
+/data_processed/*
+!/data_processed/.gitkeep
+
+# R and RStudio local files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# Local environment and credentials
+.Renviron
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
